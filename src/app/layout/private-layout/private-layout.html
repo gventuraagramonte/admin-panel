@@ -1,0 +1,39 @@
+<mat-sidenav-container class="container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <h3 class="brand">Admin Panel</h3>
+
+    <mat-nav-list>
+      <a mat-list-item routerLink="/app/dashboard">
+        <mat-icon>dashboard</mat-icon>
+        Dashboard
+      </a>
+
+      <a mat-list-item routerLink="/app/users">
+        <mat-icon>people</mat-icon>
+        Users
+      </a>
+
+      <a mat-list-item routerLink="/app/roles">
+        <mat-icon>security</mat-icon>
+        Roles
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <mat-toolbar color="primary">
+      <span>Admin Panel</span>
+      <span class="spacer"></span>
+      <button mat-icon-button>
+        <mat-icon>notifications</mat-icon>
+      </button>
+      <button mat-icon-button>
+        <mat-icon>account_circle</mat-icon>
+      </button>
+    </mat-toolbar>
+
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

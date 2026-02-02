@@ -1,0 +1,26 @@
+.brand {
+  font-weight: 700;
+  padding: 16px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+
+  a {
+    padding: 10px 12px;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+
+  a.active {
+    background: #e8eaf6;
+    font-weight: 600;
+  }
+}
+
+.bottom {
+  margin-top: auto;
+  padding: 16px;
+}
